@@ -26,25 +26,25 @@ announcements:
   limit: 5
 
 intro: >-
-  We study the physics of **polymers and other soft materials** for **energy dominance** and the **circular economy**. We also develop **physics-informed machine learning** methods, with particular interest in *representation* and *learning from limited data*.
+  We study the physics of **polymers and other soft materials**, with a focus on **energy storage** and **polymer recycling**. We also develop **physics-informed machine learning** methods, with particular interest in *representation* and *learning from limited data*.
 
 recruitment: >-
   We welcome **undergraduate researchers** and expect to recruit **two PhD students** starting in Spring or Fall 2027. One position requires U.S. citizenship; the other is open to all applicants.
 ---
 
 <div class="home-research-cards">
-  <a class="research-card" href="{{ '/research/#energy-dominance' | relative_url }}">
+  <a class="research-card" href="{{ '/research/#energy-storage' | relative_url }}">
     <img src="{{ '/assets/img/research/energy.jpg' | relative_url }}" alt="Polymer electrolyte between a lithium-metal anode and a layered cathode, with lithium ions and anions dispersed among the polymer chains" width="1294" height="887" loading="lazy">
     <div class="research-card__body">
-    <h2>Soft materials for energy dominance</h2>
+    <h2>Soft materials for energy storage</h2>
     <p>We study how molecular interactions, chain motion, and material structure govern <strong>transport, mechanical response, and stability</strong>. Understanding these relationships helps explain the performance of soft materials in energy storage and conversion.</p>
     <span class="research-card__more">Learn more →</span>
     </div>
   </a>
-  <a class="research-card" href="{{ '/research/#circular-economy' | relative_url }}">
+  <a class="research-card" href="{{ '/research/#polymer-recycling' | relative_url }}">
     <img src="{{ '/assets/img/research/interface.jpg' | relative_url }}" alt="Two polymer layers peeling apart while diblock copolymer chains bridge the interface" width="1251" height="887" loading="lazy">
     <div class="research-card__body">
-    <h2>Soft materials for the circular economy</h2>
+    <h2>Polymer recycling and reuse</h2>
     <p>Polymer recovery and reuse depend on composition, compatibility, and changes in molecular structure. We study how <strong>mixtures, interfaces, and reprocessing</strong> affect material behavior and the properties retained through successive processing cycles.</p>
     <span class="research-card__more">Learn more →</span>
     </div>

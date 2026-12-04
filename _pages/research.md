@@ -9,7 +9,7 @@ nav: true
 nav_order: 1
 ---
 
-## Soft materials for energy dominance {#energy-dominance}
+## Soft materials for energy storage {#energy-storage}
 
 <figure class="research-figure"><img src="{{ '/assets/img/research/energy.jpg' | relative_url }}" alt="Polymer electrolyte between a lithium-metal anode and a layered cathode, with lithium ions and anions dispersed among the polymer chains" width="1294" height="887" loading="lazy"></figure>
 
@@ -19,7 +19,7 @@ We study the molecular origins of transport and material response. How do local 
 
 Molecular simulation and physical theory help resolve these relationships across different structures and conditions. The aim is to understand the physical factors that govern performance in energy storage and conversion.
 
-## Soft materials for the circular economy {#circular-economy}
+## Polymer recycling and reuse {#polymer-recycling}
 
 <figure class="research-figure"><img src="{{ '/assets/img/research/interface.jpg' | relative_url }}" alt="Two polymer layers peeling apart while diblock copolymer chains bridge the interface" width="1251" height="887" loading="lazy"></figure>
 
